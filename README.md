@@ -1,5 +1,7 @@
 # 🏠 Toshkent Housing Price Prediction
 
+> 🌐 **Live Demo:** [Loyihani jonli ko'rish uchun bu yerni bosing (https://house-predicting.streamlit.app)](https://house-predicting.streamlit.app)
+
 Toshkent shahridagi uylarning narxini Machine Learning algoritmlari yordamida bashorat qilish loyihasi.
 
 This project predicts house prices in Tashkent using Machine Learning (Linear Regression & Random Forest Regressor).
