@@ -18,7 +18,7 @@ def predict(district: str, rooms: int, size: float, level: int, max_levels: int)
     """
     script_dir = os.path.dirname(os.path.abspath(__file__))
     project_root = os.path.dirname(script_dir)
-    model_path = os.path.join(project_root, 'models', 'best_model.joblib')
+    model_path = os.path.join(project_root, 'models', 'best_model.joblib.gz')
 
     if not os.path.exists(model_path):
         print(f"Xato: {model_path} topilmadi.")

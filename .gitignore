@@ -37,8 +37,9 @@ venv.bak/
 *.swp
 *.swo
 
-# Models (too large for Git, regenerate with train.py)
+# Models (too large for Git, use compressed .gz)
 models/*.joblib
+!models/*.joblib.gz
 
 # Temporary files
 extracted_code.py

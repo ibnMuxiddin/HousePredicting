@@ -114,8 +114,8 @@ def train_models():
 
     model_dir = os.path.join(project_root, 'models')
     os.makedirs(model_dir, exist_ok=True)
-    model_path = os.path.join(model_dir, 'best_model.joblib')
-    joblib.dump(best_pipeline, model_path)
+    model_path = os.path.join(model_dir, 'best_model.joblib.gz')
+    joblib.dump(best_pipeline, model_path, compress=('gzip', 3))
     print(f"Eng yaxshi model ({best_name}) saqlandi: {model_path}")
 
     # Natijalar xulosasi

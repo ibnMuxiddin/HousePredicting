@@ -56,10 +56,16 @@ python src/prepare_data.py
 python src/train.py
 ```
 
-4. **Narxni bashorat qilish (namuna):**
+4. **Narxni bashorat qilish (namuna skript orqali):**
 ```bash
 python src/predict.py
 ```
+
+5. **Streamlit interaktiv veb-ilovasini ishga tushirish:**
+```bash
+streamlit run app.py
+```
+Bu buyruq brauzerda loyihaning vizual taqdimotini (Kalkulyator va Grafiklar) ochadi. Loyihani [Streamlit Community Cloud](https://streamlit.io/cloud) ga yuklash orqali barchaga ochiq qilish mumkin.
 
 ## 📈 Model natijalari / Results
 
